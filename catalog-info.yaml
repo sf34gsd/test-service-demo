@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: test-service-demo
+  annotations:
+    github.com/project-slug: sf34gsd/test-service-demo
+spec:
+  type: service
+  lifecycle: development
+  owner: platform-team
